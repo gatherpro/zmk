@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(west init:*)",
+      "Bash(pip install:*)",
+      "Bash(west update:*)",
+      "Bash(west build:*)",
+      "Bash(pip --version:*)",
+      "Bash(west espressif install:*)",
+      "Bash(./install.bat esp32s3)",
+      "Bash(bash:*)",
+      "Bash(winget search:*)",
+      "Bash(cat:*)",
+      "Bash(source:*)",
+      "Bash(git remote set-url:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
